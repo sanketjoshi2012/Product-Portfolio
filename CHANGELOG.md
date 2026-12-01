@@ -24,3 +24,9 @@
 
 - Added commercial solution lifecycle case study, with individual versus team delivery counts, collaboration, outcome limitations and proposed measurement framework.
 - Linked from homepage and reused shared case study styles. Browser QA pending.
+
+## Phase 2 — Paid-to-Free Content Strategy case study (review draft)
+
+- Added evidence-led growth strategy case study and normalized download comparison.
+- Linked from homepage; replaced specific executive title with senior leadership wording.
+- Browser QA and owner review pending.
