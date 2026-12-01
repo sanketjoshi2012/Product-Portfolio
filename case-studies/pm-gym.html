@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PM Gym — Product case study | Sanket Joshi</title>
+<meta name="description" content="How I built PM Gym, scoped AI feedback, tested grading quality and designed an experiment for repeat practice.">
+<meta name="theme-color" content="#F7F7F2">
+<link rel="icon" href="../assets/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../assets/styles.css">
+<link rel="stylesheet" href="../assets/case-study.css">
+<script src="../assets/site.js" defer></script>
+</head>
+<body id="top">
+<a class="skip-link" href="#main">Skip to content</a>
+<header class="site-header"><div class="shell header-inner">
+<a class="brand" href="../index.html"><span class="brand-mark" aria-hidden="true">SJ</span> Sanket Joshi</a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="main-nav" hidden>Menu</button>
+<nav id="main-nav" aria-label="Main navigation"><a href="../index.html#work">Work</a><a href="../index.html#about">About</a><a class="button button-small" href="../index.html#contact">Contact me</a></nav>
+</div></header>
+<main class="shell case-shell" id="main" tabindex="-1">
+<a class="text-link" href="../index.html#pm-gym">← Back to selected work</a>
+<section class="case-hero" aria-labelledby="case-title">
+<p class="eyebrow">Independent product · October 2026 – present</p>
+<h1 id="case-title">PM Gym</h1>
+<h2>Can actionable feedback make product practice worth repeating?</h2>
+<p>I started PM Gym while learning Product Management myself. Reading frameworks helped me understand concepts, but writing a case answer and figuring out what to improve was a different challenge. I wanted to build a free place to practise that skill.</p>
+<div class="actions"><a class="button" href="https://sanketjoshi2012.github.io/pm-gym/">Try PM Gym</a><a class="text-link" href="https://github.com/sanketjoshi2012/pm-gym">View source</a></div>
+</section>
+<div class="case-grid">
+<article class="card"><p class="eyebrow">My role</p><h3>Product ownership</h3><p>I define the product direction, requirements, priorities, experiments and release criteria. I use AI-assisted development tools for implementation and work with contributors on feedback and calibration.</p></article>
+<article class="card"><p class="eyebrow">Audience</p><h3>Career switchers</h3><p>Aspiring PMs, especially analysts, engineers, designers and consultants who want practical exercises without a paid bootcamp. This is the intended audience, not a validated market segment.</p></article>
+<article class="card case-accent"><p class="eyebrow">Shipped scope</p><h3>15 cases · 4 AI pilots</h3><p>As of November 30, 2026. All cases have model answers and rubrics; four offer experimental AI feedback. These are delivery milestones, not adoption metrics.</p></article>
+</div>
+<section class="case-section" aria-labelledby="mvp"><h2 id="mvp">01. Start with the simplest useful product</h2><p>I launched quizzes, learning exercises and written case studies before adding AI. A static website with local progress storage kept hosting costs low and removed the need for accounts. The trade-off was no cross-device progress or reliable person-level identity.</p><p>Model answers and rubrics gave learners a way to assess their own work. My next hypothesis was that specific feedback on their own reasoning would give them a stronger reason to practise again.</p></section>
+<section class="case-section" aria-labelledby="pilot"><h2 id="pilot">02. Test the feedback loop, not the size of the library</h2><p>Rather than grade all 15 cases with AI, I selected four: FotMob, Cricbuzz, Spotify and Swiggy. This limited calibration effort, cost and exposure to unreliable feedback. The other eleven retained model answers and rubrics.</p>
+<ol class="case-flow"><li><strong>Write</strong><span>Attempt a case in your own words.</span></li><li><strong>Get feedback</strong><span>Receive rubric scores and evidence from your answer.</span></li><li><strong>Improve</strong><span>Use the Biggest Lever to focus revision.</span></li><li><strong>Try again</strong><span>Submit another answer for evaluation.</span></li></ol>
+<p class="note">Conceptual learning loop based on the shipped experience.</p>
+<p>I chose a fixed three-point rubric per dimension over unrestricted AI feedback. The grading service validates quoted evidence against the submitted answer and recomputes totals. This makes feedback easier to inspect, although a coarse scale can obscure borderline differences.</p></section>
+<section class="case-section" aria-labelledby="calibration"><h2 id="calibration">03. Pause when quality is uncertain</h2><p>I temporarily disabled grading to calibrate it before wider exposure. Recruitment yielded fewer human answers than planned, so I used a small synthetic benchmark with one human reviewer and explicitly kept the experimental label.</p>
+<div class="case-grid">
+<article class="card"><p class="eyebrow">Exact agreement</p><h3>65.7%</h3><p>Human and AI dimension scores matched.</p></article>
+<article class="card"><p class="eyebrow">Within one point</p><h3>95.2%</h3><p>On the three-point rubric scale.</p></article>
+<article class="card"><p class="eyebrow">Observed weakness</p><h3>5 disagreements</h3><p>All five two-point disagreements were AI-generous.</p></article>
+</div><p class="note">November 23 benchmark: 105 dimension ratings across a small answer set. One human reviewer and synthetic examples; not representative user data or independent validation. Source: PM Gym release notes and decision log.</p>
+<p>The findings supported a limited experimental pilot, not a claim that the grader was accurate for every learner. Independent human calibration remains necessary before expanding coverage.</p></section>
+<section class="case-section" aria-labelledby="iteration"><h2 id="iteration">04. Make feedback useful while editing</h2><p>The original Improve my answer action hid the feedback panel. A learner had to remember the advice or reopen it manually. I replaced this with a compact Biggest Lever panel that stays visible below the editor during revision.</p><p>I chose an inline panel over a sticky overlay to preserve mobile editing space. It reuses existing feedback rather than making another paid AI call. I also prioritized clear experimental labels, loading states and fair-feedback ratings ahead of a broader redesign.</p></section>
+<section class="case-section" aria-labelledby="measurement"><h2 id="measurement">05. Decide what success means before expanding</h2><p>The main experiment asks whether people who receive a successful grade submit another answer within 14 days. A second successful grade may be on the same case or another pilot case. I chose repeat practice rather than score improvement as the primary learning metric.</p>
+<div class="card case-accent"><p class="eyebrow">Decision framework · planned, not achieved</p><h3>14-day repeat successful grading</h3><p>Among consenting browser identities with a first successful grade at least 14 days ago, measure the share receiving another successful grade within that window.</p><dl class="decision-list"><div><dt>30% or more</dt><dd>Continue, subject to further independent calibration before expansion.</dd></div><div><dt>15% to below 30%</dt><dd>Iterate on the biggest drop-off and retest.</dd></div><div><dt>Below 15%</dt><dd>Freeze expansion and reassess the hypothesis.</dd></div></dl><p class="note">Current analytics specification: target 30 first-graded identities; decision deadline December 31, 2026. No outcome is reported yet.</p></div>
+<p>I instrumented the grading journey with consent-based Mixpanel events and separate aggregate service counters. The counters measure successful grading events, not distinct returning people. Without accounts, cross-device identity and analytics consent limit the interpretation of retention. This experiment measures repeat behaviour, not causal lift over a no-feedback control.</p></section>
+<section class="case-section" aria-labelledby="lessons"><h2 id="lessons">06. What I learned and what comes next</h2><p>Shipping a feature is different from validating its value. The pilot taught me to treat feedback quality as a release gate, keep operational costs bounded, and instrument the learning loop before investing in visual polish.</p><p>My next priorities are to collect mature repeat-practice cohorts, obtain more independent human grading examples, and use learner feedback to decide whether to expand AI grading. I have not established product-market fit or demonstrated a retention uplift.</p><p class="note">Evidence is based on the product decision log, analytics specification and release history through November 30, 2026. The experiment is ongoing as of December 1.</p>
+<div class="actions"><a class="text-link" href="https://github.com/sanketjoshi2012/pm-gym/blob/main/docs/PRODUCT_DECISIONS.md">Product decision log</a><a class="text-link" href="https://github.com/sanketjoshi2012/pm-gym/blob/main/CHANGELOG.md">Release history</a></div></section>
+<section class="section contact"><div><h2>Explore more of my work</h2><p>See my commercial product contributions and independent projects.</p></div><div class="actions"><a class="button" href="../index.html#work">Back to portfolio</a><a class="text-link" href="../index.html#contact">Contact me</a></div></section>
+</main><footer class="shell footer"><span>Sanket Joshi</span><a class="text-link" href="#top">Back to top</a></footer>
+</body></html>

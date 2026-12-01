@@ -11,3 +11,5 @@ Work on a review branch. Get the owner’s approval before merging, deploying pu
 Use the owner’s supplied or verified facts. Preserve exact employment titles and dates. Keep download counts and their observation dates distinct from user counts, leads, revenue and retention outcomes. Describe PM Gym’s 14-day repeat grading as a metric definition until measured results are approved.
 
 Credit team contributions accurately. Label hackathon proposals and research as team projects. Keep confidential company and customer information private. Represent AI-assisted development accurately. Require an approved destination or genuine asset before adding a CV, LinkedIn link, screenshot, case study or cover.
+
+Do not reproduce third-party website screenshots, logos, book covers or other third-party images without explicit permission. Use original diagrams, text and links to source websites instead. Owner-created PM Gym screenshots may be used after review.
