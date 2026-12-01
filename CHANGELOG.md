@@ -13,3 +13,9 @@
 - Added a direct PM Gym anchor, tightened hero spacing, and exposed contact email.
 - Clarified KNIME AI authorship and PM Gym metric wording; added supplied AI project links and team hackathon labels.
 - Browser and accessibility regression checks pending; no merge or deployment.
+
+## Phase 2 — PM Gym case study (review draft)
+
+- Added standalone case study with MVP decisions, four-case pilot, calibration limitations, revision UX, measurement and pre-defined decision thresholds.
+- Linked from homepage; reused sage palette and shared responsive navigation.
+- Added approved CV and LinkedIn links; browser QA and public release remain pending.
