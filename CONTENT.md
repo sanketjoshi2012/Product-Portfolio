@@ -28,8 +28,8 @@ The review branch revises the provisional hero and contact copy to explicitly na
 
 ## Pending assets and verification
 
-- Current CV PDF and permission to publish it. Resume navigation and CTA are omitted pending the file.
-- Exact LinkedIn profile URL. The site has an empty internal configuration value.
+- Approved CV uploaded to assets/Sanket_Joshi_PM_CV (1).pdf; linked from navigation, hero and contact.
+- Approved LinkedIn profile: https://www.linkedin.com/in/sanket-joshi-897961102/.
 - Optional professional portrait, approved project screenshots and genuine book covers. Phase 1 uses text-based cards.
 - Confirmed publication and technical project links if the owner wants direct links from these sections.
 - Supporting evidence and approved screenshots for later case studies. Verify changes to date-sensitive numbers with the owner.
@@ -40,4 +40,4 @@ The review branch revises the provisional hero and contact copy to explicitly na
 - Featured work now precedes career highlights. PM Gym has a direct hero-area anchor.
 - PM Gym’s metric definition is separate from Mixpanel instrumentation; no measured result is claimed.
 - Added the owner-supplied KNIME Hub links for KPI Interpreter and Reimbursement Validator Agent. Live destination checks remain pending.
-- CV and LinkedIn remain pending approved public assets.
+- CV and LinkedIn are now approved and integrated.
