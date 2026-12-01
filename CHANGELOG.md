@@ -19,3 +19,8 @@
 - Added standalone case study with MVP decisions, four-case pilot, calibration limitations, revision UX, measurement and pre-defined decision thresholds.
 - Linked from homepage; reused sage palette and shared responsive navigation.
 - Added approved CV and LinkedIn links; browser QA and public release remain pending.
+
+## Phase 2 — KNIME Templates case study (review draft)
+
+- Added commercial solution lifecycle case study, with individual versus team delivery counts, collaboration, outcome limitations and proposed measurement framework.
+- Linked from homepage and reused shared case study styles. Browser QA pending.
