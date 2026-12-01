@@ -45,3 +45,7 @@ The review branch revises the provisional hero and contact copy to explicitly na
 ## PM Gym detailed case study — review draft
 
 Sources: PM Gym docs/PRODUCT_DECISIONS.md (DEC-001, 002, 004, 007–012, 016), CHANGELOG.md (2.5.0–2.7.2), and docs/analytics.md (section 3.2–3.3). The newer analytics specification supersedes older README experiment thresholds. Calibration figures describe dimension-level agreement, not product accuracy or retention. No private operational details or invented user outcomes included. Review first-person reflections before public launch.
+
+## KNIME Templates case study — review draft
+
+Based on the owner's CV verification and subsequent clarification: co-led approximately 70 templates, personally developed 35+, owned use-case shortlisting through development, quality review, write-ups and publication; Sales and ecosystem partner collaboration, Finance domain leadership. Public catalogue supplied by owner. Counts are self-reported delivery measures. No invented prioritization scoring, conversion, revenue or adoption outcomes. Proposed measurement framework and first-person reflections require owner review.
