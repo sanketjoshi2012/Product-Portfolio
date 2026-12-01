@@ -30,3 +30,9 @@
 - Added evidence-led growth strategy case study and normalized download comparison.
 - Linked from homepage; replaced specific executive title with senior leadership wording.
 - Browser QA and owner review pending.
+
+## Phase 2 — KNIME Team Plan case study (review draft)
+
+- Added discovery, launch readiness, cross-functional collaboration and lifecycle messaging case study.
+- Linked from homepage. Distinguished implemented communication from unmeasured conversion outcomes and future experiment proposals.
+- Browser QA and owner review pending.
