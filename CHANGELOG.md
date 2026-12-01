@@ -36,3 +36,10 @@
 - Added discovery, launch readiness, cross-functional collaboration and lifecycle messaging case study.
 - Linked from homepage. Distinguished implemented communication from unmeasured conversion outcomes and future experiment proposals.
 - Browser QA and owner review pending.
+
+## Visual polish V2 — review draft
+
+- Compacted the hero, profile and section spacing; moved career metrics closer to the top.
+- Shortened project and hackathon summaries, added original process diagrams and normalized download chart, simplified contact actions.
+- Preserved sage palette, case studies and source links; no third-party images added.
+- PM Gym screenshot and browser regression review pending.
