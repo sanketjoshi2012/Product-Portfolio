@@ -7,7 +7,7 @@
 - The homepage highlights 35+ independently developed business solutions, 1,700+ combined downloads across two AI solutions, doubled content downloads following an evidence-led distribution strategy, and two co-authored technical books.
 - PM Gym launched in October 2026. It had 15 case studies as of November 30, 2026. Experimental AI grading was introduced across four pilot cases. Mixpanel instruments the product. Repeat successful grading within 14 days is the defined primary learning metric. Achievement of the target requires evidence.
 - KNIME Templates was co-led and comprised approximately 70 reusable analytics templates. Sanket individually developed 35+ and owned their solution lifecycle.
-- Sanket proposed the paid-to-free strategy to the VP of Evangelism, who presented it to the board. Following implementation, content downloads doubled and supported lead generation.
+- Sanket proposed the paid-to-free strategy to senior leadership, and the recommendation was subsequently presented to the board. Following implementation, content downloads doubled and supported lead generation.
 - KNIME Team Plan contributions included approximately four to five discovery calls, troubleshooting, bug escalation, release testing, product education, personas and lifecycle email journeys.
 - KPI Interpreter and Reimbursement Validator Agent were individually developed at KNIME. Reported totals on December 1, 2026 were 1,015 and 737 downloads respectively. The homepage displays 1,000+ and 700+.
 - YouTube Premium, Razorpay and Flipkart vs. Amazon India were team hackathon projects. The YouTube Premium concept was a proposal. The e-commerce team’s sixth-place finish is omitted from the homepage to keep focus on the research.
@@ -49,3 +49,7 @@ Sources: PM Gym docs/PRODUCT_DECISIONS.md (DEC-001, 002, 004, 007–012, 016), C
 ## KNIME Templates case study — review draft
 
 Based on the owner's CV verification and subsequent clarification: co-led approximately 70 templates, personally developed 35+, owned use-case shortlisting through development, quality review, write-ups and publication; Sales and ecosystem partner collaboration, Finance domain leadership. Public catalogue supplied by owner. Counts are self-reported delivery measures. No invented prioritization scoring, conversion, revenue or adoption outcomes. Proposed measurement framework and first-person reflections require owner review.
+
+## Paid-to-Free Content Strategy case study — review draft
+
+Owner-confirmed evidence: content performance analysis and A/B testing informed the recommendation, senior leadership took it to the board, downloads doubled following implementation, and additional leads supported Sales follow-up. Use generic senior-leadership wording at the owner's request. Do not disclose internal experiment details or claim causal lift, conversion or revenue outcomes. Hybrid access and the measurement framework are retrospective alternatives. The chart is a normalized illustration of the reported doubling, not raw data.
