@@ -220,3 +220,8 @@ nav a:not(.button):hover { text-decoration: underline; text-underline-offset: .2
 @media(max-width:53rem){ .portfolio-home .work-grid > .card { grid-column:span 6; } }
 @media(max-width:40rem){ .portfolio-home .hero,.portfolio-home .feature { grid-template-columns:minmax(0,1fr); } .portfolio-home .work-grid > .card { grid-column:1/-1; } .portfolio-home .hero h1 { font-size:clamp(2rem,9vw,3rem); } }
 @media(max-width:23rem){ .portfolio-home .profile-history { grid-template-columns:1fr; } .portfolio-home .solution { grid-template-columns:1fr; } .portfolio-home .solution > span { text-align:left; } }
+
+/* Owner feedback: make the personal introduction prominent. */
+.portfolio-home .hero-greeting { font-family: var(--headings); font-size: clamp(1.35rem, 2.5vw, 2rem); font-weight: 800; line-height: 1.25; margin-bottom: .65rem; }
+.portfolio-home .contact .contact-address { margin-top: .45rem; font-size: .9rem; }
+.portfolio-home .contact-address a { color: var(--accent); text-underline-offset: .2em; }
