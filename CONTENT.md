@@ -53,3 +53,7 @@ Based on the owner's CV verification and subsequent clarification: co-led approx
 ## Paid-to-Free Content Strategy case study — review draft
 
 Owner-confirmed evidence: content performance analysis and A/B testing informed the recommendation, senior leadership took it to the board, downloads doubled following implementation, and additional leads supported Sales follow-up. Use generic senior-leadership wording at the owner's request. Do not disclose internal experiment details or claim causal lift, conversion or revenue outcomes. Hybrid access and the measurement framework are retrospective alternatives. The chart is a normalized illustration of the reported doubling, not raw data.
+
+## KNIME Team Plan case study — review draft
+
+Owner-confirmed experience during Data Analyst tenure: approximately 4–5 customer discovery calls, troubleshooting, critical bug escalation, release testing, educational video coordination with Marketing and Education, blogs and workflows, personas and stage-specific lifecycle emails (clicked Apply without completing checkout, completed form without payment, purchased and onboarding). Emails were implemented; qualitative replies provided intent signals. No measured email performance, activation improvement, roadmap ownership or revenue claim. Proposed holdout and guardrails are retrospective recommendations. Owner review required.
