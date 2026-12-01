@@ -41,3 +41,7 @@ The review branch revises the provisional hero and contact copy to explicitly na
 - PM Gym’s metric definition is separate from Mixpanel instrumentation; no measured result is claimed.
 - Added the owner-supplied KNIME Hub links for KPI Interpreter and Reimbursement Validator Agent. Live destination checks remain pending.
 - CV and LinkedIn are now approved and integrated.
+
+## PM Gym detailed case study — review draft
+
+Sources: PM Gym docs/PRODUCT_DECISIONS.md (DEC-001, 002, 004, 007–012, 016), CHANGELOG.md (2.5.0–2.7.2), and docs/analytics.md (section 3.2–3.3). The newer analytics specification supersedes older README experiment thresholds. Calibration figures describe dimension-level agreement, not product accuracy or retention. No private operational details or invented user outcomes included. Review first-person reflections before public launch.
