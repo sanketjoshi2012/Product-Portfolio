@@ -9,14 +9,14 @@
 - KNIME Templates was co-led and comprised approximately 70 reusable analytics templates. Sanket individually developed 35+ and owned their solution lifecycle.
 - Sanket proposed the paid-to-free strategy to the VP of Evangelism, who presented it to the board. Following implementation, content downloads doubled and supported lead generation.
 - KNIME Team Plan contributions included approximately four to five discovery calls, troubleshooting, bug escalation, release testing, product education, personas and lifecycle email journeys.
-- KPI Interpreter and Reimbursement Validator Agent were independently developed. Reported totals on December 1, 2026 were 1,015 and 737 downloads respectively. The homepage displays 1,000+ and 700+.
+- KPI Interpreter and Reimbursement Validator Agent were individually developed at KNIME. Reported totals on December 1, 2026 were 1,015 and 737 downloads respectively. The homepage displays 1,000+ and 700+.
 - YouTube Premium, Razorpay and Flipkart vs. Amazon India were team hackathon projects. The YouTube Premium concept was a proposal. The e-commerce team’s sixth-place finish is omitted from the homepage to keep focus on the research.
 - Sanket co-authored KNIME Beginner’s Luck and KNIME Advanced Luck. The paper listed on the site was published at TPDL by Springer in 2023. Sanket co-delivered 15+ analytics workshops across EMEA and APAC.
 - FinRAG uses retrieval-augmented generation for financial document analysis. The FIFA World Cup 2026 AI Assistant uses MCP for conversational access to live football data.
 
 ## Provisional copy
 
-The hero headline, positioning paragraph and contact closing use the brief’s provisional copy. The project summaries are editorial condensations of the supplied facts and are ready for owner review.
+The review branch revises the provisional hero and contact copy to explicitly name Product Management and foreground PM Gym. The project summaries are editorial condensations of the supplied facts and are ready for owner review.
 
 ## Supplied destinations
 
@@ -34,3 +34,10 @@ The hero headline, positioning paragraph and contact closing use the brief’s p
 - Confirmed publication and technical project links if the owner wants direct links from these sections.
 - Supporting evidence and approved screenshots for later case studies. Verify changes to date-sensitive numbers with the owner.
 - Final canonical URL and approved social preview image after the destination is decided.
+
+## Homepage review changes
+
+- Featured work now precedes career highlights. PM Gym has a direct hero-area anchor.
+- PM Gym’s metric definition is separate from Mixpanel instrumentation; no measured result is claimed.
+- Added the owner-supplied KNIME Hub links for KPI Interpreter and Reimbursement Validator Agent. Live destination checks remain pending.
+- CV and LinkedIn remain pending approved public assets.
