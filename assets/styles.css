@@ -160,3 +160,21 @@ nav a:not(.button):hover { text-decoration: underline; text-underline-offset: .2
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { scroll-behavior: auto !important; }
 }
+
+/* Homepage review: keep the flagship near the first viewport. */
+.hero { padding-top: clamp(2rem, 4vw, 3rem); gap: clamp(1.25rem, 3vw, 2.75rem); }
+.hero h1 { font-size: clamp(2.4rem, 4.6vw, 4.25rem); }
+.profile { gap: .85rem; }
+.profile-project { border-top: 1px solid #afc8ba; padding-top: .75rem; }
+.profile-project .text-link { min-height: 2.75rem; }
+#work { margin-top: clamp(2rem, 4vw, 3.25rem); }
+.contact-email { overflow-wrap: anywhere; max-width: 100%; }
+.contact .actions { min-width: 0; }
+@media (max-width: 40rem) {
+  .hero h1 { font-size: clamp(2.25rem, 9.8vw, 3.6rem); }
+  .profile { padding: 1rem; }
+  .profile-history { display: grid; grid-template-columns: 1fr 1fr; gap: .5rem; }
+  .profile-history .eyebrow { grid-column: 1 / -1; }
+  .profile-history p + p { margin-top: 0; }
+  .contact .actions { align-items: flex-start; }
+}
