@@ -29,14 +29,3 @@ document.querySelector('.site-header').addEventListener('keydown', (event) => {
 
 narrowScreen.addEventListener('change', syncNavigation);
 syncNavigation();
-
-// Set this once the portfolio owner supplies the exact profile URL.
-const linkedInUrl = '';
-
-if (linkedInUrl) {
-  const linkedIn = document.createElement('a');
-  linkedIn.href = linkedInUrl;
-  linkedIn.className = 'text-link';
-  linkedIn.textContent = 'LinkedIn';
-  document.querySelector('#contact .actions').append(linkedIn);
-}
