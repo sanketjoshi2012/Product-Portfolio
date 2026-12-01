@@ -1,0 +1,27 @@
+.case-shell { max-width: 66rem; padding-top: 1.5rem; }
+.case-hero { margin: 1rem 0 1.5rem; padding: clamp(1.5rem, 5vw, 3.5rem); background: var(--dark); color: white; border-radius: var(--radius); }
+.case-hero h1 { font-size: clamp(3rem, 8vw, 5.5rem); letter-spacing: -.065em; margin: .4rem 0 .65rem; }
+.case-hero h2 { font-size: clamp(1.5rem, 3vw, 2.3rem); max-width: 38rem; }
+.case-hero p { color: var(--on-dark); max-width: 46rem; margin-top: 1rem; }
+.case-hero .actions { margin-top: 1.3rem; }
+.case-hero .button { background: var(--sage); color: var(--dark); }
+.case-hero .button:hover { background: white; }
+.case-hero .text-link { color: white; }
+.case-hero :focus-visible { outline-color: white; }
+.case-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 1rem; margin-block: 1.25rem; }
+.case-accent { background: var(--sage); }
+.case-accent p { color: var(--muted-on-sage); }
+.case-section { max-width: 56rem; margin: clamp(2.5rem,6vw,4rem) auto 0; }
+.case-section h2 { font-size: clamp(1.6rem,4vw,2.3rem); margin-bottom: .9rem; }
+.case-section > p { margin-block: .85rem; }
+.case-section .note { font-size: .875rem; }
+.case-flow { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); gap: .65rem; padding: 0; list-style: none; counter-reset: steps; }
+.case-flow li { counter-increment: steps; border: 1px solid var(--border); background: var(--surface); border-radius: 1rem; padding: 1rem; }
+.case-flow li::before { content: counter(steps, decimal-leading-zero); display: block; font-weight: 800; color: var(--accent); }
+.case-flow span { display: block; font-size: .9rem; color: var(--muted); }
+.decision-list { margin: 1rem 0; }
+.decision-list div { border-top: 1px solid #afc8ba; padding: .6rem 0; }
+.decision-list dt { font-weight: 750; }
+.decision-list dd { color: var(--muted-on-sage); }
+@media(max-width: 46rem) { .case-grid { grid-template-columns: 1fr; } .case-flow { grid-template-columns: repeat(2,minmax(0,1fr)); } }
+@media(max-width: 25rem) { .case-flow { grid-template-columns: 1fr; } }
