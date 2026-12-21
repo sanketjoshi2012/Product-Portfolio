@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>PM Gym — The decision to freeze | Sanket Joshi</title>
+  <meta name="description" content="A PM case study: how an AI-powered practice platform attracted organic reach, measured repeat usage, and followed a precommitted freeze decision.">
+  <meta name="theme-color" content="#F7F7F2">
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./assets/styles.css">
+  <style>
+    .report-wrap{max-width:900px;margin:0 auto;padding:clamp(2rem,7vw,5rem) 0 5rem}
+    .report-wrap .eyebrow{margin-bottom:1rem}
+    .report-wrap h1{font-size:clamp(2.4rem,6vw,4.5rem);letter-spacing:-.055em;line-height:1.08;max-width:15ch}
+    .report-wrap .lead{font-size:clamp(1.15rem,2.5vw,1.4rem);max-width:62ch;margin:1.4rem 0 2rem}
+    .report-wrap h2{font-size:clamp(1.5rem,3vw,2rem);margin-bottom:.8rem}
+    .report-wrap section{margin-top:3rem}
+    .report-wrap section p{margin:.75rem 0}
+    .decision-banner{background:#dceae1;border:1px solid #b8d6c2;padding:1.3rem 1.5rem;border-radius:1.3rem;margin-top:2rem}
+    .decision-banner strong{display:block;font-family:Manrope,system-ui,sans-serif;font-size:1.3rem;color:#193a31}
+    .decision-banner p{color:#43574e;margin:.5rem 0 0}
+    .metric-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.8rem;margin-top:1.5rem}
+    .metric-box{background:#fff;border:1px solid #dce3db;border-radius:1rem;padding:1.1rem}
+    .metric-box strong{display:block;font-family:Manrope,system-ui,sans-serif;font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.1;color:#193a31}
+    .metric-box span{display:block;font-size:.83rem;color:#64716c;margin-top:.5rem}
+    .report-table{width:100%;border-collapse:collapse;margin:1.2rem 0;background:#fff}
+    .report-table th,.report-table td{text-align:left;padding:.8rem .95rem;border-bottom:1px solid #dce3db}
+    .report-table th{background:#193a31;color:white;font-size:.92rem}
+    .report-table td:last-child{text-align:right;font-weight:700;white-space:nowrap}
+    .report-table tr:last-child td{background:#f1f5ef}
+    .smallprint{font-size:.88rem;color:#64716c}
+    .report-wrap ul{padding-left:1.35rem;color:#43574e}
+    .report-wrap li{margin:.5rem 0}
+    .report-wrap a{text-underline-offset:.2em}
+    .back{display:inline-block;margin-top:2rem}
+    @media(max-width:650px){.metric-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.report-table th,.report-table td{padding:.65rem .5rem;font-size:.9rem}}
+  </style>
+</head>
+<body>
+  <a class="skip-link" href="#report">Skip to case study</a>
+  <header class="site-header">
+    <div class="shell header-inner">
+      <a class="brand" href="./index.html#work"><span class="brand-mark" aria-hidden="true">SJ</span> Sanket Joshi</a>
+      <nav aria-label="Page navigation"><a href="./index.html#work">Portfolio</a><a href="https://sanketjoshi2012.github.io/pm-gym/">Live product</a></nav>
+    </div>
+  </header>
+  <main id="report" class="shell report-wrap">
+    <p class="eyebrow">Independent product case study · October–December 2026</p>
+    <h1>PM Gym: Knowing when to stop building</h1>
+    <p class="lead">I built an AI-assisted Product Management practice platform, launched it publicly, attracted organic attention, and then froze active development when the core repeat-learning behavior did not meet a decision rule I had set beforehand.</p>
+    <div class="decision-banner" aria-label="Product decision">
+      <strong>Decision · December 21, 2026: Freeze expansion, keep the product live.</strong>
+      <p>14.3% observed repeat grading (1 of 7 graded browser IDs), below the precommitted 15% freeze threshold. This is a portfolio and resource-allocation decision under uncertainty—not proof that demand is absent.</p>
+    </div>
+    <section aria-labelledby="problem"><h2 id="problem">The problem and hypothesis</h2>
+      <p>Aspiring PMs can read frameworks and model answers, but practising a product decision and receiving personalized feedback is harder. PM Gym offered lessons, quizzes, case studies, model answers, and an experimental rubric-based AI grader.</p>
+      <p><strong>Key hypothesis:</strong> after receiving AI feedback, a learner would improve and submit a second graded answer to the same case within 14 days. More impressions or first-time attempts would not, by themselves, validate that learning loop.</p>
+    </section>
+    <section aria-labelledby="approach"><h2 id="approach">What I shipped and measured</h2>
+      <ul>
+        <li>Launched a responsive practice platform on GitHub Pages, with case drafts stored locally.</li>
+        <li>Added rubric-based AI grading through a Cloudflare Worker and Anthropic, initially for four cases and later five.</li>
+        <li>Introduced <strong>Retry with Fix</strong> and <strong>Speak Your Answer</strong> in response to the attempt-to-submission friction and learner suggestions.</li>
+        <li>Instrumented practice starts, grade requests, successful grades, retries, and voice input in consent-gated Mixpanel analytics.</li>
+        <li>Tested two problem-first LinkedIn challenges, Spotify and Netflix, as organic acquisition channels.</li>
+      </ul>
+    </section>
+    <section aria-labelledby="results"><h2 id="results">Evidence, not just impressions</h2>
+      <div class="metric-grid" aria-label="Netflix LinkedIn post performance">
+        <div class="metric-box"><strong>41,534</strong><span>Netflix post impressions</span></div>
+        <div class="metric-box"><strong>259</strong><span>LinkedIn link engagements</span></div>
+        <div class="metric-box"><strong>97</strong><span>Post saves</span></div>
+        <div class="metric-box"><strong>15</strong><span>Comments</span></div>
+      </div>
+      <table class="report-table">
+        <thead><tr><th scope="col">Metric</th><th scope="col">Observed</th></tr></thead>
+        <tbody>
+          <tr><td>Tracked browser IDs · Dec 14–20</td><td>57</td></tr>
+          <tr><td>Browser IDs starting any practice · Dec 14–20</td><td>23</td></tr>
+          <tr><td>Browser IDs requesting an AI grade · Dec 14–20</td><td>4</td></tr>
+          <tr><td>Browser IDs receiving an AI grade · Dec 14–20</td><td>4</td></tr>
+          <tr><td>Second grade in original graded-browser cohort</td><td>1 of 7 (14.3%)</td></tr>
+        </tbody>
+      </table>
+      <p class="smallprint"><strong>Measurement caveat:</strong> LinkedIn link engagements are not measured website visits; December 14–20 activity and the original grading cohort have different windows and cannot be read as one funnel. Browser IDs are not verified individuals, some activity may include internal QA, consent gating limits coverage, and the original cohort is very small. Two invited voice testers did not respond, so their experiences are unknown.</p>
+    </section>
+    <section aria-labelledby="decision"><h2 id="decision">The decision rule</h2>
+      <p>Before reviewing the outcome, I committed to continue expanding at <strong>30%+</strong> repeat grading, investigate one major friction point at <strong>15–29%</strong>, and <strong>freeze expansion below 15%</strong>. The observed 14.3% fell below that boundary.</p>
+      <p>I therefore kept PM Gym live as a functioning portfolio project while pausing new product features, AI case expansion, and recurring acquisition experiments. Essential fixes and occasional editorial case studies may continue within a one-to-two-hour weekly limit. My principal focus shifted to PM job applications and interview preparation.</p>
+    </section>
+    <section aria-labelledby="lessons"><h2 id="lessons">What I learned</h2>
+      <ul>
+        <li><strong>Distribution and product value are different:</strong> strong LinkedIn engagement did not translate into sufficient evidence of repeat grading.</li>
+        <li><strong>Validate behavior, not only functionality:</strong> the retry flow worked on mobile, but people clicking Retry with Fix did not necessarily submit another answer.</li>
+        <li><strong>Preserve the counterfactual:</strong> predefined thresholds prevented me from moving the goalposts after seeing disappointing results.</li>
+        <li><strong>Be precise about uncertainty:</strong> a seven-browser cohort is enough to inform a small, time-constrained investment decision—not enough to make a sweeping market claim.</li>
+      </ul>
+      <p><strong>Interview takeaway:</strong> I took a product from problem framing and launch through instrumentation, learner-informed iteration, and a disciplined decision to stop expanding it.</p>
+    </section>
+    <section aria-labelledby="sources"><h2 id="sources">Product and decision records</h2>
+      <ul>
+        <li><a href="https://sanketjoshi2012.github.io/pm-gym/">Explore PM Gym</a></li>
+        <li><a href="https://github.com/sanketjoshi2012/pm-gym/blob/main/docs/PRODUCT_DECISIONS.md">GitHub product decision log (DEC-025)</a></li>
+        <li><a href="https://github.com/sanketjoshi2012/pm-gym/blob/main/docs/analytics.md">Analytics definitions and limitations</a></li>
+        <li><a href="https://docs.google.com/document/d/1C2sZoDSG_TCeV8kRBlJEaogv9rLzV-ldVrehYXvUrck/edit">Original Google Docs decision journal</a> (access may be restricted)</li>
+      </ul>
+      <a class="text-link back" href="./index.html#work">← Back to selected product work</a>
+    </section>
+  </main>
+  <footer class="shell footer"><span>Sanket Joshi · Product portfolio</span><a class="text-link" href="#report">Back to top</a></footer>
+</body>
+</html>
