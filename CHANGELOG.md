@@ -43,3 +43,10 @@
 - Shortened project and hackathon summaries, added original process diagrams and normalized download chart, simplified contact actions.
 - Preserved sage palette, case studies and source links; no third-party images added.
 - PM Gym screenshot and browser regression review pending.
+
+## December 21, 2026 — PM Gym portfolio decision update
+
+- Updated the live Pages-source homepage PM Gym card from pending experiment to December 21 maintenance-mode decision.
+- Updated the existing PM Gym case study, preserving the earlier product narrative while adding repeat-grading outcomes, LinkedIn acquisition results and limitations.
+- Corrected AI-graded case count to five, noted small-sample limitations, and updated the content register.
+- Documentation and portfolio content only; no PM Gym grading code changed.
