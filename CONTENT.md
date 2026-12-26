@@ -10,7 +10,7 @@
 - Sanket proposed the paid-to-free strategy to the VP of Evangelism, who presented it to the board. Following implementation, content downloads doubled and supported lead generation.
 - KNIME Team Plan contributions included approximately four to five discovery calls, troubleshooting, bug escalation, release testing, product education, personas and lifecycle email journeys.
 - KPI Interpreter and Reimbursement Validator Agent were independently developed. Reported totals on December 1, 2026 were 1,015 and 737 downloads respectively. The homepage displays 1,000+ and 700+.
-- YouTube Premium, Razorpay and Flipkart vs. Amazon India were team hackathon projects. The YouTube Premium concept was a proposal. The e-commerce team’s sixth-place finish is omitted from the homepage to keep focus on the research.
+- YouTube Premium, Razorpay and Flipkart vs. Amazon India were team hackathon projects. The YouTube Premium concept was a proposal, and the team earned third place in Ayuda Learning’s Product Sense team hackathon on November 28, 2026. The owner supplied the award certificate, linked from the YouTube Premium card. The e-commerce research team earned sixth place in Ayuda Learning’s Conducting Secondary Research team hackathon on November 21, 2026. The owner supplied the award certificate, linked from the Flipkart vs. Amazon India card.
 - Sanket co-authored KNIME Beginner’s Luck and KNIME Advanced Luck. The paper listed on the site was published at TPDL by Springer in 2023. Sanket co-delivered 15+ analytics workshops across EMEA and APAC.
 - FinRAG uses retrieval-augmented generation for financial document analysis. The FIFA World Cup 2026 AI Assistant uses MCP for conversational access to live football data.
 
