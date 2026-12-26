@@ -50,3 +50,7 @@
 - Updated the existing PM Gym case study, preserving the earlier product narrative while adding repeat-grading outcomes, LinkedIn acquisition results and limitations.
 - Corrected AI-graded case count to five, noted small-sample limitations, and updated the content register.
 - Documentation and portfolio content only; no PM Gym grading code changed.
+
+## December 26, 2026 — Product Thinking card order
+
+- Grouped the two certificate-backed team hackathon projects together, with Razorpay at the end. No project content, certificate or other page changes.
